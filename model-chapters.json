@@ -1,0 +1,1004 @@
+{
+  "m3-competition-sedan-with-m-xdrive": {
+    "media": {
+      "exterior": "model-highlights/0-exterior.webp",
+      "interior": "model-highlights/0-interior.webp",
+      "performance": "model-highlights/0-performance.webp",
+      "digital": "model-highlights/0-digital.webp",
+      "assistance": "model-highlights/0-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "M3 Competition Sedan with M xDrive",
+        "image": "cars/model-36.webp",
+        "url": "vehicle.html?model=m3-competition-sedan-with-m-xdrive",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G80/32HJ",
+        "type": "Petrol"
+      },
+      {
+        "name": "M340i Sedan",
+        "image": "model-highlights/variant-49.webp",
+        "url": "https://configure.bmw.co.za/en_ZA/configure/G20/40FF",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G20/40FF",
+        "type": "Petrol"
+      },
+      {
+        "name": "320i Sedan",
+        "image": "cars/model-34.webp",
+        "url": "vehicle.html?model=320i-sedan",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G20/50FF",
+        "type": "Petrol"
+      }
+    ],
+    "interior": [
+      "Carbon bucket seats",
+      "The optional M Carbon seats have deep side bolsters and openings in the backrests. Look closely and the exposed carbon structure is visible behind the cushions."
+    ],
+    "digital": [
+      "BMW Operating System",
+      "The central screen groups navigation, media and vehicle settings. Controls on the steering wheel keep frequently used functions close to hand."
+    ],
+    "driving": "M xDrive distributes power between the front and rear axles as grip and driving conditions change.",
+    "assistTitle": "A view around the car.",
+    "assistText": "Available surround-view cameras bring the area around the vehicle onto the centre display, helping the driver judge kerbs and parking spaces."
+  },
+  "x3-20": {
+    "media": {
+      "exterior": "model-highlights/1-exterior.webp",
+      "interior": "model-highlights/1-interior.webp",
+      "performance": "model-highlights/1-performance.webp",
+      "digital": "model-highlights/1-digital.webp",
+      "assistance": "model-highlights/1-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "X3 20 SAV",
+        "image": "cars/model-19.webp",
+        "url": "vehicle.html?model=x3-20",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G45/16GP",
+        "type": "Petrol"
+      },
+      {
+        "name": "X3 20d xDrive SAV",
+        "image": "model-highlights/variant-64.webp",
+        "url": "https://www.bmw.co.za/en/all-models/x-series/x3/bmw-x3.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G45/16GR",
+        "type": "Diesel"
+      },
+      {
+        "name": "X3 M50 xDrive",
+        "image": "model-highlights/variant-30.webp",
+        "url": "https://www.bmw.co.za/en/all-models/m-series/x3-m50/bmw-x3-m50.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G45/72GP",
+        "type": "Petrol"
+      },
+      {
+        "name": "X3 30e xDrive SAV",
+        "image": "model-highlights/variant-15.webp",
+        "url": "https://www.bmw.co.za/en/all-models/x-series/x3/bmw-x3-phev.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G45/66GP",
+        "type": "BMW model"
+      }
+    ],
+    "interior": [
+      "A cabin shaped by light",
+      "Light runs across the dashboard and into the front doors. The broad centre console sits between the front seats, with the curved screen above it."
+    ],
+    "digital": [
+      "BMW Intelligent Personal Assistant",
+      "Voice commands let the driver ask for a destination or adjust compatible cabin functions while keeping their eyes on the road."
+    ],
+    "driving": "Available adaptive suspension adjusts the dampers to suit the road and the chosen driving mode.",
+    "assistTitle": "Parking assistance.",
+    "assistText": "Available parking assistance helps with manoeuvring into tight spaces. The level of steering and speed support depends on the equipment fitted."
+  },
+  "m2-coupe": {
+    "media": {
+      "exterior": "model-highlights/2-exterior.webp",
+      "interior": "model-highlights/2-interior.webp",
+      "performance": "model-highlights/2-performance.webp",
+      "digital": "model-highlights/2-digital.webp",
+      "assistance": "model-highlights/2-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "M2 Coupé",
+        "image": "cars/model-40.webp",
+        "url": "vehicle.html?model=m2-coupe",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G87/22DM",
+        "type": "Petrol"
+      },
+      {
+        "name": "M240i xDrive Coupe",
+        "image": "model-highlights/variant-53.webp",
+        "url": "https://www.bmw.co.za/en/all-models/m-series/bmw-2-series-m-models/bmw-m2-coupe.html#bmw-m240i-xdrive",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G42/52CM",
+        "type": "Petrol"
+      },
+      {
+        "name": "220i Coupe",
+        "image": "cars/model-38.webp",
+        "url": "vehicle.html?model=220i-coupe",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G42/12CM",
+        "type": "Petrol"
+      }
+    ],
+    "interior": [
+      "M Sport seats",
+      "Deep shoulder supports frame the front seats. Their shape helps hold the driver in place through a sequence of bends."
+    ],
+    "digital": [
+      "M Drive Professional",
+      "This available package brings additional driving tools to the M2, including functions designed for use on a closed circuit."
+    ],
+    "driving": "A turbocharged straight-six delivers power to the rear wheels. The short wheelbase gives the M2 its distinctive responses.",
+    "assistTitle": "Parking assistance.",
+    "assistText": "Available parking assistance helps with manoeuvring into tight spaces. The level of steering and speed support depends on the equipment fitted."
+  },
+  "118": {
+    "media": {
+      "exterior": "model-highlights/3-exterior.webp",
+      "interior": "model-highlights/3-interior.webp",
+      "performance": "model-highlights/3-performance.webp",
+      "digital": "model-highlights/3-digital.webp",
+      "assistance": "model-highlights/3-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "118",
+        "image": "cars/model-43.webp",
+        "url": "vehicle.html?model=118",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/F70/12GE",
+        "type": "Petrol"
+      },
+      {
+        "name": "M135 xDrive Sports hatch",
+        "image": "model-highlights/variant-58.webp",
+        "url": "https://www.bmw.co.za/en/all-models/m-series/bmw-m-135/bmw-m135.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/F70MPA/22GE",
+        "type": "Petrol"
+      }
+    ],
+    "interior": [
+      "The curved display",
+      "The instrument cluster and central touchscreen sit together behind one curved surface. The centre of the dashboard is angled towards the driver."
+    ],
+    "digital": [
+      "Head-up display",
+      "An available head-up display projects driving information into the driver’s field of view above the dashboard."
+    ],
+    "driving": "The compact hatchback pairs a transverse petrol engine with front-wheel drive.",
+    "assistTitle": "Parking assistance.",
+    "assistText": "Available parking assistance helps with manoeuvring into tight spaces. The level of steering and speed support depends on the equipment fitted."
+  },
+  "220i-coupe": {
+    "media": {
+      "exterior": "model-highlights/4-exterior.webp",
+      "interior": "model-highlights/4-interior.webp",
+      "performance": "model-highlights/4-performance.webp",
+      "digital": "model-highlights/4-digital.webp",
+      "assistance": "model-highlights/4-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "220i Coupe",
+        "image": "cars/model-38.webp",
+        "url": "vehicle.html?model=220i-coupe",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G42/12CM",
+        "type": "Petrol"
+      },
+      {
+        "name": "220d Coupe",
+        "image": "model-highlights/variant-71.webp",
+        "url": "https://www.bmw.co.za/en/all-models/2-series/2-series-coupe/bmw-2-series-coupe.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G42/12CN",
+        "type": "Diesel"
+      },
+      {
+        "name": "M240i xDrive Coupe",
+        "image": "model-highlights/variant-53.webp",
+        "url": "https://www.bmw.co.za/en/all-models/m-series/bmw-2-series-m-models/bmw-m2-coupe.html#bmw-m240i-xdrive",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G42/52CM",
+        "type": "Petrol"
+      },
+      {
+        "name": "M2 Coupé",
+        "image": "cars/model-40.webp",
+        "url": "vehicle.html?model=m2-coupe",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G87/22DM",
+        "type": "Petrol"
+      }
+    ],
+    "interior": [
+      "At the wheel",
+      "The M leather steering wheel places the shift paddles within reach of the driver’s fingertips. Look past the rim to see the instrument display."
+    ],
+    "digital": [
+      "BMW Digital Key",
+      "A compatible smartphone can act as a vehicle key. Availability depends on the phone, vehicle equipment and setup."
+    ],
+    "driving": "A turbocharged four-cylinder engine drives the rear wheels through an automatic transmission.",
+    "assistTitle": "A view around the car.",
+    "assistText": "Available surround-view cameras bring the area around the vehicle onto the centre display, helping the driver judge kerbs and parking spaces."
+  },
+  "320i-sedan": {
+    "media": {
+      "exterior": "road-beyond.webp",
+      "interior": "model-highlights/320-cabin.webp",
+      "performance": "cars/model-34.webp",
+      "digital": "model-highlights/0-digital.webp",
+      "assistance": "model-highlights/0-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "320i Sedan",
+        "image": "cars/model-34.webp",
+        "url": "vehicle.html?model=320i-sedan",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G20/50FF",
+        "type": "Petrol"
+      },
+      {
+        "name": "320d Sedan",
+        "image": "model-highlights/variant-70.webp",
+        "url": "https://configure.bmw.co.za/en_ZA/configure/G20/30FU",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G20/30FU",
+        "type": "Diesel"
+      },
+      {
+        "name": "M340i Sedan",
+        "image": "model-highlights/variant-49.webp",
+        "url": "https://configure.bmw.co.za/en_ZA/configure/G20/40FF",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G20/40FF",
+        "type": "Petrol"
+      },
+      {
+        "name": "M3 Competition Sedan with M xDrive",
+        "image": "cars/model-36.webp",
+        "url": "vehicle.html?model=m3-competition-sedan-with-m-xdrive",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G80/32HJ",
+        "type": "Petrol"
+      }
+    ],
+    "interior": [
+      "The driver’s seat",
+      "The low seating position and centre console give the driver a defined space, while the rear doors give passengers direct access to the second row."
+    ],
+    "digital": [
+      "ConnectedDrive",
+      "BMW’s connected services link the car with navigation, infotainment and remote functions. Available services depend on the vehicle’s equipment."
+    ],
+    "driving": "The longitudinal petrol engine and rear-wheel drive give the 320i its classic sports-sedan layout.",
+    "assistTitle": "A view around the car.",
+    "assistText": "Available surround-view cameras bring the area around the vehicle onto the centre display, helping the driver judge kerbs and parking spaces."
+  },
+  "420i-coupe": {
+    "media": {
+      "exterior": "model-highlights/6-exterior.webp",
+      "interior": "model-highlights/6-interior.webp",
+      "digital": "model-highlights/6-digital.webp",
+      "assistance": "model-highlights/6-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "420i Coupé",
+        "image": "cars/model-27.webp",
+        "url": "vehicle.html?model=420i-coupe",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G22/12HB",
+        "type": "Petrol"
+      },
+      {
+        "name": "420d Coupé",
+        "image": "model-highlights/variant-68.webp",
+        "url": "https://www.bmw.co.za/en/all-models/4-series/4-series-coupe/bmw-4-series-coupe.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G22/42FN",
+        "type": "Diesel"
+      },
+      {
+        "name": "M440i xDrive Coupé",
+        "image": "model-highlights/variant-39.webp",
+        "url": "https://www.bmw.co.za/en/all-models/m-series/bmw-4-series-m-models/bmw-m4-coupe.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G22/72HB/FMANL,P0300,S01A1,S01G0,S0258,S02PA,S02T4,S02TB,S02VB,S02VL,S0302,S0316,S0322,S0403,S0428,S0430,S0431,S043W,S0459,S0488,S0493,S04U0,S04UR,S0534,S0544,S0548,S05AC,S05AS,S05DA,S05DN,S05DS,S0688,S06AC,S06AE,S06AK,S06C3,S06NX,S06U3,S06VB,S06WC,S0704,S0711,S0715,S0754,S0760,S0775,S0823,S08KH,S08R9,S08SX,S08WM",
+        "type": "Petrol"
+      },
+      {
+        "name": "M4 Comp. M xDrive Coupé",
+        "image": "cars/model-29.webp",
+        "url": "vehicle.html?model=m4-competition-m-xdrive-coupe",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G82/32HK",
+        "type": "Petrol"
+      }
+    ],
+    "interior": [
+      "Upholstery in detail",
+      "The contours of the seat bolsters and the seams in the upholstery give the Coupé cabin much of its character. Trim choices vary by specification."
+    ],
+    "digital": [
+      "BMW iDrive",
+      "The central display gives access to media, navigation and vehicle settings through the BMW operating system."
+    ],
+    "driving": "Power from the four-cylinder petrol engine reaches the rear wheels through the automatic gearbox.",
+    "assistTitle": "A view around the car.",
+    "assistText": "Available surround-view cameras bring the area around the vehicle onto the centre display, helping the driver judge kerbs and parking spaces."
+  },
+  "530i-sedan": {
+    "media": {
+      "exterior": "model-highlights/7-exterior.webp",
+      "interior": "model-highlights/7-interior.webp",
+      "performance": "model-highlights/7-performance.webp",
+      "digital": "model-highlights/7-digital.webp",
+      "assistance": "model-highlights/7-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "530i Sedan",
+        "image": "cars/model-26.webp",
+        "url": "vehicle.html?model=530i-sedan",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G60/42FJ",
+        "type": "Petrol"
+      },
+      {
+        "name": "520d Sedan",
+        "image": "model-highlights/variant-67.webp",
+        "url": "https://www.bmw.co.za/en/all-models/bmw-5-series-overview/sedan/bmw-5-series-sedan-overview.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G60/12FL",
+        "type": "Diesel"
+      },
+      {
+        "name": "i5 eDrive40",
+        "image": "cars/model-5.webp",
+        "url": "vehicle.html?model=i5-edrive40",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G60E/11HG",
+        "type": "Electric"
+      },
+      {
+        "name": "M5 Sedan",
+        "image": "model-highlights/variant-19.webp",
+        "url": "https://www.bmw.co.za/en/all-models/m-series/m5-series/bmw-m5-sedan.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G90/82FK",
+        "type": "BMW model"
+      }
+    ],
+    "interior": [
+      "The Interaction Bar",
+      "The illuminated strip extends across the dashboard into the doors. It brings lighting and touch-sensitive controls together along a single surface."
+    ],
+    "digital": [
+      "The illuminated control surface",
+      "The Interaction Bar doubles as a lighting element and a surface for selected cabin controls."
+    ],
+    "driving": "The 530i combines four-cylinder petrol power with the long wheelbase of the executive sedan.",
+    "assistTitle": "Parking assistance.",
+    "assistText": "Available parking assistance helps with manoeuvring into tight spaces. The level of steering and speed support depends on the equipment fitted."
+  },
+  "740-sedan": {
+    "media": {
+      "exterior": "model-highlights/8-exterior.webp",
+      "interior": "model-highlights/8-interior.webp",
+      "performance": "model-highlights/8-performance.webp",
+      "digital": "model-highlights/8-digital.webp",
+      "assistance": "model-highlights/8-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "740 Sedan",
+        "image": "cars/model-25.webp",
+        "url": "vehicle.html?model=740-sedan",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G70/52HZ",
+        "type": "Petrol"
+      },
+      {
+        "name": "M760e xDrive Sedan",
+        "image": "model-highlights/variant-18.webp",
+        "url": "https://configure.bmw.co.za/en_ZA/configure/G70/82HZ",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G70/82HZ",
+        "type": "BMW model"
+      },
+      {
+        "name": "i7 50 xDrive Sedan",
+        "image": "model-highlights/variant-6.webp",
+        "url": "https://configure.bmw.co.za/en_ZA/configure/G70/62HY",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G70/62HY",
+        "type": "Electric"
+      }
+    ],
+    "interior": [
+      "The second row",
+      "The long rear compartment is where the 7 Series makes its strongest impression. Available rear-seat entertainment brings the screen down from the headlining."
+    ],
+    "digital": [
+      "BMW Panoramic Vision",
+      "Driving information appears across the base of the windscreen. The central touchscreen complements the display in front of the occupants."
+    ],
+    "driving": "The suspension and drive settings can be tailored for a more relaxed ride or a sharper response.",
+    "assistTitle": "Parking from outside.",
+    "assistText": "Available remote-control parking lets the driver manoeuvre the 7 Series into a tight space from a compatible smartphone."
+  },
+  "x1-sdrive18i": {
+    "media": {
+      "exterior": "model-highlights/9-exterior.webp",
+      "interior": "model-highlights/9-interior.webp",
+      "performance": "model-highlights/9-performance.webp",
+      "digital": "model-highlights/9-digital.webp",
+      "assistance": "model-highlights/9-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "X1 sDrive18i SAV",
+        "image": "cars/model-23.webp",
+        "url": "vehicle.html?model=x1-sdrive18i",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/U11/22EE",
+        "type": "Petrol"
+      },
+      {
+        "name": "X1 sDrive18d SAV",
+        "image": "model-highlights/variant-65.webp",
+        "url": "https://www.bmw.co.za/en/all-models/x-series/x1/bmw-x1.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/U11/12EG",
+        "type": "Diesel"
+      },
+      {
+        "name": "X1 M35i xDrive SAV",
+        "image": "model-highlights/variant-34.webp",
+        "url": "https://www.bmw.co.za/en/all-models/m-series/x1-m35i/bmw-x1-m35i-xdrive-suv.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/U11/12EF",
+        "type": "Petrol"
+      },
+      {
+        "name": "iX1 xDrive30 SAV",
+        "image": "cars/model-3.webp",
+        "url": "vehicle.html?model=ix1-xdrive30",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/U11/22HM",
+        "type": "Electric"
+      }
+    ],
+    "interior": [
+      "A floating centre console",
+      "The armrest carries the drive controls and leaves an open storage area underneath. The curved display sits above the slim dashboard."
+    ],
+    "digital": [
+      "BMW Digital Key",
+      "A compatible phone can store the digital key, allowing access to the X1 without taking a separate key out of a bag."
+    ],
+    "driving": "The compact petrol drivetrain sends power to the front wheels through an automatic transmission.",
+    "assistTitle": "A view around the car.",
+    "assistText": "Available surround-view cameras bring the area around the vehicle onto the centre display, helping the driver judge kerbs and parking spaces."
+  },
+  "x2-sdrive18i": {
+    "media": {
+      "exterior": "model-highlights/10-exterior.webp",
+      "interior": "model-highlights/10-interior.webp",
+      "digital": "model-highlights/10-digital.webp",
+      "assistance": "model-highlights/10-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "X2 sDrive18i",
+        "image": "cars/model-21.webp",
+        "url": "vehicle.html?model=x2-sdrive18i",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/U10/12GM",
+        "type": "Petrol"
+      },
+      {
+        "name": "X2 M35i xDrive Sport Activity Coupé",
+        "image": "model-highlights/variant-32.webp",
+        "url": "https://www.bmw.co.za/en/all-models/m-series/x2-m35i/bmw-x2-m35ixdrive-overview.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/U10/82GM",
+        "type": "Petrol"
+      },
+      {
+        "name": "iX2 eDrive20 Sport Activity Coupé",
+        "image": "model-highlights/variant-3.webp",
+        "url": "https://www.bmw.co.za/en/all-models/bmw-i/ix2/bmw-ix2-overview.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/U10/72GN",
+        "type": "Electric"
+      }
+    ],
+    "interior": [
+      "Light from above",
+      "The available panoramic glass roof extends over the passenger compartment, bringing light into the cabin beneath the X2’s sloping roof."
+    ],
+    "digital": [
+      "Head-up display",
+      "The available projection shows driving information above the dashboard, within the driver’s field of view."
+    ],
+    "driving": "The sDrive18i uses a front-driven petrol layout beneath its coupé-style SUV body.",
+    "assistTitle": "A view around the car.",
+    "assistText": "Available surround-view cameras bring the area around the vehicle onto the centre display, helping the driver judge kerbs and parking spaces."
+  },
+  "x5-40d-xdrive": {
+    "media": {
+      "exterior": "model-highlights/11-exterior.webp",
+      "interior": "model-highlights/11-interior.webp",
+      "performance": "model-highlights/11-performance.webp",
+      "digital": "model-highlights/11-digital.webp",
+      "assistance": "model-highlights/11-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "X5 40d xDrive",
+        "image": "cars/model-47.webp",
+        "url": "vehicle.html?model=x5-40d-xdrive",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G65/82HV",
+        "type": "Diesel"
+      },
+      {
+        "name": "X5 50e xDrive",
+        "image": "model-highlights/variant-13.webp",
+        "url": "https://www.bmw.co.za/en/all-models/x-series/suv/bmw-x5.html#plug-in-hybrid",
+        "build": null,
+        "type": "BMW model"
+      },
+      {
+        "name": "iX5 60 xDrive",
+        "image": "model-highlights/variant-1.webp",
+        "url": "https://www.bmw.co.za/en/all-models/x-series/suv/bmw-ix5.html",
+        "build": null,
+        "type": "Electric"
+      }
+    ],
+    "interior": [
+      "Room for the journey",
+      "The upright rear body gives the second row generous headroom. The wide tailgate opens directly into the load compartment."
+    ],
+    "digital": [
+      "A display across the windscreen",
+      "BMW Panoramic Vision places information along the lower edge of the windscreen, with the central screen alongside it."
+    ],
+    "driving": "The diesel drivetrain works with xDrive all-wheel drive for traction on changing road surfaces.",
+    "assistTitle": "Parking assistance.",
+    "assistText": "Available parking assistance helps with manoeuvring into tight spaces. The level of steering and speed support depends on the equipment fitted."
+  },
+  "x7-xdrive40d": {
+    "media": {
+      "exterior": "model-highlights/12-exterior.webp",
+      "interior": "model-highlights/12-interior.webp",
+      "performance": "model-highlights/12-performance.webp",
+      "digital": "model-highlights/12-digital.webp",
+      "assistance": "model-highlights/12-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "X7 xDrive40d SAV",
+        "image": "cars/model-45.webp",
+        "url": "vehicle.html?model=x7-xdrive40d",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G07/22EN",
+        "type": "Diesel"
+      },
+      {
+        "name": "X7 M60i xDrive SAV",
+        "image": "model-highlights/variant-21.webp",
+        "url": "https://www.bmw.co.za/en/all-models/m-series/x7-m60i/bmw-x7-m60i.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G07/32EM",
+        "type": "Petrol"
+      }
+    ],
+    "interior": [
+      "Three rows of seating",
+      "The cabin extends into a third seating row. The available six-seat layout gives the middle row two individual seats."
+    ],
+    "digital": [
+      "Sound for three rows",
+      "The available Bowers & Wilkins system places speakers throughout the passenger compartment, including the rear seating area."
+    ],
+    "driving": "Air suspension helps the large SUV maintain its ride height as passengers and luggage are added.",
+    "assistTitle": "Parking assistance.",
+    "assistText": "Available parking assistance helps with manoeuvring into tight spaces. The level of steering and speed support depends on the equipment fitted."
+  },
+  "m4-competition-m-xdrive-coupe": {
+    "media": {
+      "exterior": "model-highlights/13-exterior.webp",
+      "interior": "model-highlights/13-interior.webp",
+      "performance": "model-highlights/13-performance.webp",
+      "digital": "model-highlights/13-digital.webp",
+      "assistance": "model-highlights/13-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "M4 Comp. M xDrive Coupé",
+        "image": "cars/model-29.webp",
+        "url": "vehicle.html?model=m4-competition-m-xdrive-coupe",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G82/32HK",
+        "type": "Petrol"
+      },
+      {
+        "name": "M440i xDrive Coupé",
+        "image": "model-highlights/variant-39.webp",
+        "url": "https://www.bmw.co.za/en/all-models/m-series/bmw-4-series-m-models/bmw-m4-coupe.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G22/72HB/FMANL,P0300,S01A1,S01G0,S0258,S02PA,S02T4,S02TB,S02VB,S02VL,S0302,S0316,S0322,S0403,S0428,S0430,S0431,S043W,S0459,S0488,S0493,S04U0,S04UR,S0534,S0544,S0548,S05AC,S05AS,S05DA,S05DN,S05DS,S0688,S06AC,S06AE,S06AK,S06C3,S06NX,S06U3,S06VB,S06WC,S0704,S0711,S0715,S0754,S0760,S0775,S0823,S08KH,S08R9,S08SX,S08WM",
+        "type": "Petrol"
+      },
+      {
+        "name": "420i Coupé",
+        "image": "cars/model-27.webp",
+        "url": "vehicle.html?model=420i-coupe",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G22/12HB",
+        "type": "Petrol"
+      }
+    ],
+    "interior": [
+      "M steering wheel",
+      "The red M buttons on the wheel put saved driving settings within reach. Shift paddles behind the rim give the driver direct control of gear changes."
+    ],
+    "digital": [
+      "The digital M cockpit",
+      "The BMW operating system brings M-specific driving information together with media and navigation on the curved display."
+    ],
+    "driving": "The turbocharged M straight-six works with M xDrive to deliver power through all four wheels.",
+    "assistTitle": "A view around the car.",
+    "assistText": "Available surround-view cameras bring the area around the vehicle onto the centre display, helping the driver judge kerbs and parking spaces."
+  },
+  "m3-competition-m-xdrive-touring": {
+    "media": {
+      "exterior": "model-highlights/14-exterior.webp",
+      "interior": "model-highlights/14-interior.webp",
+      "performance": "model-highlights/14-performance.webp",
+      "digital": "model-highlights/14-digital.webp",
+      "assistance": "model-highlights/14-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "M3 Comp. M xDrive Touring",
+        "image": "cars/model-37.webp",
+        "url": "vehicle.html?model=m3-competition-m-xdrive-touring",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G81/22GB",
+        "type": "Petrol"
+      },
+      {
+        "name": "M3 Competition Sedan with M xDrive",
+        "image": "cars/model-36.webp",
+        "url": "vehicle.html?model=m3-competition-sedan-with-m-xdrive",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G80/32HJ",
+        "type": "Petrol"
+      }
+    ],
+    "interior": [
+      "The Touring load bay",
+      "The roof continues beyond the rear seats to a full-height tailgate. Folding the rear backrests extends the luggage floor towards the front seats."
+    ],
+    "digital": [
+      "Connected from the cockpit",
+      "The central touchscreen gives access to navigation and media alongside the Touring’s M-specific driving displays."
+    ],
+    "driving": "A straight-six and M xDrive give the Touring the same performance focus as its sedan sibling.",
+    "assistTitle": "A view around the car.",
+    "assistText": "Available surround-view cameras bring the area around the vehicle onto the centre display, helping the driver judge kerbs and parking spaces."
+  },
+  "420i-convertible": {
+    "media": {
+      "exterior": "model-highlights/15-exterior.webp",
+      "interior": "model-highlights/15-interior.webp",
+      "digital": "model-highlights/15-digital.webp",
+      "assistance": "model-highlights/15-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "420i Convertible",
+        "image": "cars/model-31.webp",
+        "url": "vehicle.html?model=420i-convertible",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G23/82DB",
+        "type": "Petrol"
+      },
+      {
+        "name": "M440i xDrive Convertible",
+        "image": "model-highlights/variant-44.webp",
+        "url": "https://www.bmw.co.za/en/all-models/m-series/bmw-4-series-m-models/bmw-m4-convertible.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G23/62FP/FMAMU,P0300,S01HD,S02NH,S02PA,S02TB,S02VB,S02VF,S02VL,S0302,S0322,S0337,S033B,S0387,S03YA,S0428,S0430,S0488,S0493,S04A2,S04FH,S04H1,S04NH,S04NW,S04U0,S04UR,S0534,S0552,S05AU,S05DA,S05DN,S0654,S0688,S06C4,S06NX,S06PA,S06U3,S06WC,S0710,S0715,S0760",
+        "type": "Petrol"
+      },
+      {
+        "name": "M4 Comp, M xDrive Convertible",
+        "image": "cars/model-33.webp",
+        "url": "vehicle.html?model=m4-competition-m-xdrive-convertible",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G83/42BA",
+        "type": "Petrol"
+      }
+    ],
+    "interior": [
+      "Open-air seating",
+      "With the fabric roof lowered, the front and rear seats share the same open cabin. The seat shapes and upholstery become part of the car’s exterior appearance."
+    ],
+    "digital": [
+      "Voice control",
+      "BMW Intelligent Personal Assistant can respond to spoken requests for compatible navigation and cabin functions."
+    ],
+    "driving": "The front-mounted petrol engine drives the rear wheels, with the fabric roof raised or lowered.",
+    "assistTitle": "Assistance on the road.",
+    "assistText": "Available driver assistance can support steering and distance control on suitable roads. The driver remains responsible for the vehicle."
+  },
+  "i4-edrive35-gran-coupe": {
+    "media": {
+      "exterior": "model-highlights/16-exterior.webp",
+      "interior": "model-highlights/16-interior.webp",
+      "performance": "model-highlights/16-performance.webp",
+      "digital": "model-highlights/16-digital.webp",
+      "assistance": "model-highlights/16-assistance.webp",
+      "charging": "model-highlights/16-charging.webp"
+    },
+    "variants": [
+      {
+        "name": "i4 eDrive35 Gran Coupé",
+        "image": "cars/model-7.webp",
+        "url": "vehicle.html?model=i4-edrive35-gran-coupe",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G26/52HD",
+        "type": "Electric"
+      },
+      {
+        "name": "i4 M60 Gran Coupé",
+        "image": "model-highlights/variant-10.webp",
+        "url": "https://www.bmw.co.za/en/all-models/m-series/i4-m50/bmw-i4-m50-xdrive-gran-coupe.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G26/72HD",
+        "type": "Electric"
+      }
+    ],
+    "interior": [
+      "An electric Gran Coupé cockpit",
+      "The instrument panel follows the width of the cabin. A curved display combines the driving instruments and central controls under one panel."
+    ],
+    "digital": [
+      "BMW iDrive",
+      "The operating system brings navigation, media and electric-vehicle information together on the central display."
+    ],
+    "driving": "A rear-mounted electric motor sends power directly to the rear axle.",
+    "assistTitle": "A view around the car.",
+    "assistText": "Available surround-view cameras bring the area around the vehicle onto the centre display, helping the driver judge kerbs and parking spaces."
+  },
+  "ix-xdrive45": {
+    "media": {
+      "exterior": "model-highlights/17-exterior.webp",
+      "interior": "model-highlights/17-interior.webp",
+      "performance": "model-highlights/17-performance.webp",
+      "digital": "model-highlights/17-digital.webp",
+      "assistance": "model-highlights/17-assistance.webp",
+      "charging": "model-highlights/17-charging.webp"
+    },
+    "variants": [
+      {
+        "name": "iX xDrive45 SAV",
+        "image": "cars/model-0.webp",
+        "url": "vehicle.html?model=ix-xdrive45",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/I20/42CF",
+        "type": "Electric"
+      },
+      {
+        "name": "iX xDrive60",
+        "image": "model-highlights/variant-ix60.webp",
+        "type": "Electric · 400 kW · 0–100 km/h in 4.6 s",
+        "url": "https://www.bmw.co.za/en/all-models/bmw-i/ix/bmw-ix.html#technical-data"
+      }
+    ],
+    "interior": [
+      "Sky Lounge glass roof",
+      "The available panoramic roof changes from transparent to shaded at the touch of a button, keeping the open feel of the iX cabin."
+    ],
+    "digital": [
+      "Charging in BMW Maps",
+      "The navigation system can include charging stops in a longer route and display information about the stations along the way."
+    ],
+    "driving": "Electric motors drive both axles. Available adaptive air suspension adjusts the ride to changing surfaces.",
+    "assistTitle": "Parking assistance.",
+    "assistText": "Available parking assistance helps with manoeuvring into tight spaces. The level of steering and speed support depends on the equipment fitted."
+  },
+  "i5-edrive40": {
+    "media": {
+      "exterior": "model-highlights/18-exterior.webp",
+      "interior": "model-highlights/18-interior.webp",
+      "performance": "model-highlights/18-performance.webp",
+      "digital": "model-highlights/18-digital.webp",
+      "assistance": "model-highlights/18-assistance.webp",
+      "charging": "model-highlights/18-charging.webp"
+    },
+    "variants": [
+      {
+        "name": "i5 eDrive40",
+        "image": "cars/model-5.webp",
+        "url": "vehicle.html?model=i5-edrive40",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G60E/11HG",
+        "type": "Electric"
+      },
+      {
+        "name": "i5 M60 Sedan",
+        "image": "model-highlights/variant-8.webp",
+        "url": "https://www.bmw.co.za/en/all-models/m-series/bmw-i5-m60/bmw-i5-m60xdrive-overview.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G60/62HG",
+        "type": "Electric"
+      },
+      {
+        "name": "530i Sedan",
+        "image": "cars/model-26.webp",
+        "url": "vehicle.html?model=530i-sedan",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G60/42FJ",
+        "type": "Petrol"
+      }
+    ],
+    "interior": [
+      "Light across the dashboard",
+      "The BMW Interaction Bar places light and touch controls across the front of the electric sedan. Its colour helps distinguish different cabin settings."
+    ],
+    "digital": [
+      "Charge-optimised routes",
+      "Electric route planning takes charging stops into account when calculating a journey, so the driver can review the plan before departure."
+    ],
+    "driving": "The eDrive40 uses a single rear motor, leaving the front wheels to handle steering.",
+    "assistTitle": "Parking assistance.",
+    "assistText": "Available parking assistance helps with manoeuvring into tight spaces. The level of steering and speed support depends on the equipment fitted."
+  },
+  "ix3-50-xdrive": {
+    "media": {
+      "exterior": "model-highlights/19-exterior.webp",
+      "interior": "model-highlights/19-interior.webp",
+      "performance": "model-highlights/19-performance.webp",
+      "digital": "model-highlights/19-digital.webp",
+      "assistance": "model-highlights/19-assistance.webp",
+      "charging": "model-highlights/19-charging.webp"
+    },
+    "variants": [
+      {
+        "name": "iX3 50 xDrive SAV",
+        "image": "cars/model-1.webp",
+        "url": "vehicle.html?model=ix3-50-xdrive",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/NA5/12HR",
+        "type": "Electric"
+      },
+      {
+        "name": "X3 20 SAV",
+        "image": "cars/model-19.webp",
+        "url": "vehicle.html?model=x3-20",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G45/16GP",
+        "type": "Petrol"
+      },
+      {
+        "name": "X3 30e xDrive SAV",
+        "image": "model-highlights/variant-15.webp",
+        "url": "https://www.bmw.co.za/en/all-models/x-series/x3/bmw-x3-phev.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G45/66GP",
+        "type": "BMW model"
+      }
+    ],
+    "interior": [
+      "Two luggage spaces",
+      "A front storage compartment complements the main luggage area behind the rear seats. Charging equipment can travel separately from larger bags."
+    ],
+    "digital": [
+      "BMW Panoramic Vision",
+      "The display stretches across the base of the windscreen. The driver can personalise selected information shown alongside the driving instruments."
+    ],
+    "driving": "BMW’s Heart of Joy control system coordinates key driving functions, including the electric drivetrain and braking.",
+    "assistTitle": "Parking assistance.",
+    "assistText": "Available parking assistance helps with manoeuvring into tight spaces. The level of steering and speed support depends on the equipment fitted."
+  },
+  "ix1-xdrive30": {
+    "media": {
+      "exterior": "model-highlights/20-exterior.webp",
+      "interior": "model-highlights/20-interior.webp",
+      "digital": "model-highlights/20-digital.webp",
+      "assistance": "model-highlights/20-assistance.webp",
+      "charging": "model-highlights/20-charging.webp"
+    },
+    "variants": [
+      {
+        "name": "iX1 xDrive30 SAV",
+        "image": "cars/model-3.webp",
+        "url": "vehicle.html?model=ix1-xdrive30",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/U11/22HM",
+        "type": "Electric"
+      },
+      {
+        "name": "X1 sDrive18i SAV",
+        "image": "cars/model-23.webp",
+        "url": "vehicle.html?model=x1-sdrive18i",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/U11/22EE",
+        "type": "Petrol"
+      },
+      {
+        "name": "X1 xDrive30e SAV",
+        "image": "model-highlights/variant-16.webp",
+        "url": "https://www.bmw.co.za/en/all-models/x-series/x1/bmw-x1.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/U11/32EF",
+        "type": "BMW model"
+      }
+    ],
+    "interior": [
+      "A practical load area",
+      "The tall rear opening gives access to the load floor. The rear backrests fold to make space for longer items."
+    ],
+    "digital": [
+      "BMW Curved Display",
+      "Two screens share one curved surface for driving information, navigation and entertainment."
+    ],
+    "driving": "Electric motors on both axles give the xDrive30 all-wheel drive.",
+    "assistTitle": "A view around the car.",
+    "assistText": "Available surround-view cameras bring the area around the vehicle onto the centre display, helping the driver judge kerbs and parking spaces."
+  },
+  "420i-gran-coupe": {
+    "media": {
+      "exterior": "model-highlights/21-exterior.webp",
+      "interior": "model-highlights/21-interior.webp",
+      "digital": "model-highlights/21-digital.webp",
+      "assistance": "model-highlights/21-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "420i Gran Coupé",
+        "image": "cars/model-30.webp",
+        "url": "vehicle.html?model=420i-gran-coupe",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G26/12HC",
+        "type": "Petrol"
+      },
+      {
+        "name": "420d Gran Coupé",
+        "image": "model-highlights/variant-69.webp",
+        "url": "https://www.bmw.co.za/en/all-models/4-series/gran-coupe/bmw-4-series-gran-coupe.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G26/42FR",
+        "type": "Diesel"
+      },
+      {
+        "name": "M440i Gran Coupé",
+        "image": "model-highlights/variant-42.webp",
+        "url": "https://www.bmw.co.za/en_ZA/all-models/m-series/4-series-m440i/4-series-m440i-gran-coupe-2024-g2.html",
+        "build": null,
+        "type": "Petrol"
+      },
+      {
+        "name": "i4 eDrive35 Gran Coupé",
+        "image": "cars/model-7.webp",
+        "url": "vehicle.html?model=i4-edrive35-gran-coupe",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G26/52HD",
+        "type": "Electric"
+      }
+    ],
+    "interior": [
+      "A cockpit beneath the coupé roof",
+      "The curved display brings vehicle information and entertainment together. A wide centre console separates the driver and front passenger."
+    ],
+    "digital": [
+      "BMW iDrive",
+      "The central touchscreen puts navigation, communication and media alongside driving settings in the Gran Coupé cockpit."
+    ],
+    "driving": "The petrol engine and rear-wheel drive sit beneath a five-door liftback body.",
+    "assistTitle": "A view around the car.",
+    "assistText": "Available surround-view cameras bring the area around the vehicle onto the centre display, helping the driver judge kerbs and parking spaces."
+  },
+  "m4-competition-m-xdrive-convertible": {
+    "media": {
+      "exterior": "model-highlights/22-exterior.webp",
+      "interior": "model-highlights/22-interior.webp",
+      "performance": "model-highlights/22-performance.webp",
+      "digital": "model-highlights/22-digital.webp",
+      "assistance": "model-highlights/22-assistance.webp"
+    },
+    "variants": [
+      {
+        "name": "M4 Comp, M xDrive Convertible",
+        "image": "cars/model-33.webp",
+        "url": "vehicle.html?model=m4-competition-m-xdrive-convertible",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G83/42BA",
+        "type": "Petrol"
+      },
+      {
+        "name": "M440i xDrive Convertible",
+        "image": "model-highlights/variant-44.webp",
+        "url": "https://www.bmw.co.za/en/all-models/m-series/bmw-4-series-m-models/bmw-m4-convertible.html",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G23/62FP/FMAMU,P0300,S01HD,S02NH,S02PA,S02TB,S02VB,S02VF,S02VL,S0302,S0322,S0337,S033B,S0387,S03YA,S0428,S0430,S0488,S0493,S04A2,S04FH,S04H1,S04NH,S04NW,S04U0,S04UR,S0534,S0552,S05AU,S05DA,S05DN,S0654,S0688,S06C4,S06NX,S06PA,S06U3,S06WC,S0710,S0715,S0760",
+        "type": "Petrol"
+      },
+      {
+        "name": "420i Convertible",
+        "image": "cars/model-31.webp",
+        "url": "vehicle.html?model=420i-convertible",
+        "build": "https://configure.bmw.co.za/en_ZA/configure/G23/82DB",
+        "type": "Petrol"
+      }
+    ],
+    "interior": [
+      "An M view of the instruments",
+      "The M-specific instrument display brings speed, engine speed and driving settings into the driver’s line of sight, even with the roof down."
+    ],
+    "digital": [
+      "M-specific displays",
+      "Driving settings, navigation and entertainment are accessible through the curved display and BMW operating system."
+    ],
+    "driving": "M xDrive delivers the six-cylinder engine’s output to all four wheels in the open-top M4.",
+    "assistTitle": "A view around the car.",
+    "assistText": "Available surround-view cameras bring the area around the vehicle onto the centre display, helping the driver judge kerbs and parking spaces."
+  }
+}

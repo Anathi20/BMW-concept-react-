@@ -1,0 +1,163 @@
+{
+  "m3-competition-sedan-with-m-xdrive": {
+    "mark": "M3",
+    "title": "The sports sedan with four driven wheels.",
+    "description": "M xDrive puts the Competition Sedan’s 390 kW to work. Look past its four doors and the flared wheel arches give the M3 away.",
+    "hero": "vehicle-media/m3-competition-sedan-with-m-xdrive-hero.webp",
+    "detail": "vehicle-media/m3-competition-sedan-with-m-xdrive-detail.webp"
+  },
+  "x3-20": {
+    "mark": "X3",
+    "title": "An upright silhouette with a broad stance.",
+    "description": "The long roof and nearly vertical tail give the X3 its familiar shape. At the front, vertical and diagonal grille elements distinguish this generation.",
+    "hero": "vehicle-media/x3-20-hero.webp",
+    "detail": "vehicle-media/x3-20-detail.webp"
+  },
+  "m2-coupe": {
+    "mark": "M2",
+    "title": "A straight-six in a compact coupé.",
+    "description": "The M2 pairs a short wheelbase with a wide track. Its squared-off air intakes and muscular rear arches make those proportions visible from outside.",
+    "hero": "vehicle-media/m2-coupe-hero.webp",
+    "detail": "vehicle-media/m2-coupe-detail.webp"
+  },
+  "118": {
+    "mark": "1",
+    "title": "A compact BMW for the city.",
+    "description": "A low nose flows into a steeply raked windscreen. The short rear overhang keeps the five-door 118 compact, with a hatch that opens directly into the luggage area.",
+    "hero": "vehicle-media/118-hero.webp",
+    "detail": "vehicle-media/118-detail.webp"
+  },
+  "220i-coupe": {
+    "mark": "2",
+    "title": "The classic two-door profile.",
+    "description": "A long bonnet, short rear deck and low roofline define the 220i Coupé. Its single headlight units give the front end a different expression from the larger 4 Series.",
+    "hero": "vehicle-media/220i-coupe-hero.webp",
+    "detail": "vehicle-media/220i-coupe-detail.webp"
+  },
+  "320i-sedan": {
+    "mark": "3",
+    "title": "The shape of a sports sedan.",
+    "description": "The 320i combines a low seating position with a separate boot and four full-size doors. A long bonnet and short front overhang define its side profile.",
+    "hero": "road-beyond.webp",
+    "detail": null
+  },
+  "420i-coupe": {
+    "mark": "4",
+    "title": "A grand touring silhouette.",
+    "description": "The 420i Coupé’s roof sweeps down into a short rear deck. At the front, the tall kidney grille and narrow lights emphasise its low stance.",
+    "hero": "vehicle-media/420i-coupe-hero.webp",
+    "detail": "vehicle-media/420i-coupe-detail.webp"
+  },
+  "530i-sedan": {
+    "mark": "5",
+    "title": "An executive sedan, seen from the side.",
+    "description": "The 530i carries its long roofline into a distinct luggage compartment. Inside, the wide display turns towards the driver.",
+    "hero": "vehicle-media/530i-sedan-hero.webp",
+    "detail": "vehicle-media/530i-sedan-detail.webp"
+  },
+  "740-sedan": {
+    "mark": "7",
+    "title": "A sedan designed around its passengers.",
+    "description": "The 740’s long wheelbase gives the rear cabin a central role. A high bonnet and split headlights set the front apart from the rest of the sedan range.",
+    "hero": "hero-7.webp",
+    "detail": "theatre.webp"
+  },
+  "x1-sdrive18i": {
+    "mark": "X1",
+    "title": "Compact outside, upright inside.",
+    "description": "Short overhangs and a tall roof give the X1 its compact SUV proportions. The upright rear makes room for a practical luggage area.",
+    "hero": "vehicle-media/x1-sdrive18i-hero.webp",
+    "detail": "vehicle-media/x1-sdrive18i-detail.webp"
+  },
+  "x2-sdrive18i": {
+    "mark": "X2",
+    "title": "An SUV with a coupé roofline.",
+    "description": "The X2’s rising shoulder line meets a sloping roof above the rear wheels. Its silhouette is distinctly different from the more upright X1.",
+    "hero": "vehicle-media/x2-sdrive18i-hero.webp",
+    "detail": "vehicle-media/x2-sdrive18i-detail.webp"
+  },
+  "x5-40d-xdrive": {
+    "mark": "X5",
+    "title": "The long-distance diesel SUV.",
+    "description": "The X5 40d pairs diesel power with BMW xDrive. A wide body, long wheelbase and elevated driving position give the X5 its characteristic proportions.",
+    "hero": "vehicle-media/x5-40d-xdrive-hero.webp",
+    "detail": "vehicle-media/x5-40d-xdrive-detail.webp"
+  },
+  "x7-xdrive40d": {
+    "mark": "X7",
+    "title": "Space across three rows.",
+    "description": "The X7 stretches the BMW SUV silhouette to accommodate a third row. Split headlights and a broad grille frame the upright front.",
+    "hero": "vehicle-media/x7-xdrive40d-hero.webp",
+    "detail": "vehicle-media/x7-xdrive40d-detail.webp"
+  },
+  "m4-competition-m-xdrive-coupe": {
+    "mark": "M4",
+    "title": "The Competition Coupé.",
+    "description": "Two doors, a low roof and pronounced wheel arches distinguish the M4 from its sedan sibling. M xDrive helps deliver its 390 kW through all four wheels.",
+    "hero": "vehicle-media/m4-competition-m-xdrive-coupe-hero.webp",
+    "detail": "vehicle-media/m4-competition-m-xdrive-coupe-detail.webp"
+  },
+  "m3-competition-m-xdrive-touring": {
+    "mark": "M3",
+    "title": "M performance with a Touring tailgate.",
+    "description": "The M3 Touring carries the Competition drivetrain beneath a full-length roof. A wide rear opening makes its load space accessible from the tailgate.",
+    "hero": "vehicle-media/m3-competition-m-xdrive-touring-hero.webp",
+    "detail": "vehicle-media/m3-competition-m-xdrive-touring-detail.webp"
+  },
+  "420i-convertible": {
+    "mark": "4",
+    "title": "Four seats under an opening roof.",
+    "description": "With the fabric roof raised, the 420i Convertible retains a flowing coupé profile. Lower it and the cabin opens across both rows.",
+    "hero": "vehicle-media/420i-convertible-hero.webp",
+    "detail": "vehicle-media/420i-convertible-detail.webp"
+  },
+  "i4-edrive35-gran-coupe": {
+    "mark": "i4",
+    "title": "Electric drive in a Gran Coupé.",
+    "description": "The i4’s low roofline conceals a large liftback. The eDrive35 sends power to the rear wheels, pairing the Gran Coupé shape with an electric drivetrain.",
+    "hero": "vehicle-media/i4-edrive35-gran-coupe-hero.webp",
+    "detail": "vehicle-media/i4-edrive35-gran-coupe-detail.webp"
+  },
+  "ix-xdrive45": {
+    "mark": "iX",
+    "title": "The face of the iX.",
+    "description": "The upright kidney grille sits between two slim headlights. Available Iconic Glow lighting traces the outline of the grille after dark.",
+    "hero": "vehicle-media/ix-xdrive45-hero.webp",
+    "detail": "vehicle-media/ix-xdrive45-detail.webp"
+  },
+  "i5-edrive40": {
+    "mark": "i5",
+    "title": "An electric take on the 5 Series.",
+    "description": "The eDrive40 places its electric drive at the rear axle. The result retains the long bonnet, separate boot and formal silhouette of the 5 Series Sedan.",
+    "hero": "vehicle-media/i5-edrive40-hero.webp",
+    "detail": "vehicle-media/i5-edrive40-detail.webp"
+  },
+  "ix3-50-xdrive": {
+    "mark": "iX3",
+    "title": "The Neue Klasse, in SUV form.",
+    "description": "Slim lighting and a compact upright kidney grille reinterpret the BMW front end. Inside, BMW Panoramic Vision places information along the base of the windscreen.",
+    "hero": "vehicle-media/ix3-50-xdrive-hero.webp",
+    "detail": "vehicle-media/ix3-50-xdrive-detail.webp"
+  },
+  "ix1-xdrive30": {
+    "mark": "iX1",
+    "title": "Electric drive in a compact SUV.",
+    "description": "The iX1 xDrive30 pairs its upright five-door body with an electric motor at each axle. Its compact footprint sits below the larger iX in the electric SUV range.",
+    "hero": "vehicle-media/ix1-xdrive30-hero.webp",
+    "detail": "vehicle-media/ix1-xdrive30-detail.webp"
+  },
+  "420i-gran-coupe": {
+    "mark": "4",
+    "title": "Four doors beneath a coupé roof.",
+    "description": "The 420i Gran Coupé has a rear door on either side and a liftback that opens with the rear glass. The long, low roofline ties it visually to the two-door Coupé.",
+    "hero": "vehicle-media/420i-gran-coupe-hero.webp",
+    "detail": "vehicle-media/420i-gran-coupe-detail.webp"
+  },
+  "m4-competition-m-xdrive-convertible": {
+    "mark": "M4",
+    "title": "Competition performance in the open air.",
+    "description": "The M4 Convertible brings M xDrive to a four-seat, open-top body. Its folding fabric roof changes the silhouette while the wide rear arches retain the Competition stance.",
+    "hero": "vehicle-media/m4-competition-m-xdrive-convertible-hero.webp",
+    "detail": "vehicle-media/m4-competition-m-xdrive-convertible-detail.webp"
+  }
+}
